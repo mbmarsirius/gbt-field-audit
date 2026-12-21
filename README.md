@@ -4,6 +4,8 @@ Mustafa Bulutoglulari | Marsirius AI Labs | 21 December 2026
 
 **[Read the preprint (PDF)](preprint.pdf)** · v1.0 · Not peer reviewed
 
+[Abstract and citation files](https://mbmarsirius.github.io/mustafa-bulutoglulari/green-bank/) · [DOI 10.5281/zenodo.25502130](https://doi.org/10.5281/zenodo.25502130) · [Mustafa Bulutoglulari — publications](https://mbmarsirius.github.io/mustafa-bulutoglulari/)
+
 Companion analysis for *Which Field Did Green Bank Observe? Testing Discrepant Breakthrough Listen Coordinates with Galactic H I and Scan Timing*.
 
 The practical question is which sky region a scan sampled when its recorded coordinates disagree with the named star. The code compares two positions using the shape of the Galactic 21 cm line. It also checks coordinate transfer between products and fits a separate timing model.
