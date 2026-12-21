@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the preprint and this release if these calculations support your research."
+title: "Which Field Did Green Bank Observe? Testing Discrepant Breakthrough Listen Coordinates with Galactic H I and Scan Timing"
+authors:
+  - family-names: "Bulutoglulari"
+    given-names: "Mustafa"
+    affiliation: "Marsirius AI Labs"
+version: "1.0.0"
+date-released: 2026-12-21
+repository-code: "https://github.com/mbmarsirius/gbt-field-audit"
