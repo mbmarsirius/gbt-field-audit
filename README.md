@@ -1,16 +1,28 @@
-# Which Field Did Green Bank Observe?
+# Which Field Did Green Bank Observe? Testing Discrepant Breakthrough Listen Coordinates with Galactic H I and Scan Timing
 
-Mustafa Bulutoglulari | [ORCID](https://orcid.org/0009-0007-7950-8040) | Marsirius AI Labs | 21 December 2026
+Mustafa Bulutoglulari · [ORCID](https://orcid.org/0009-0007-7950-8040) · Marsirius AI Labs · 22 December 2026
 
-**[Read the preprint (PDF)](preprint.pdf)** · v1.0 · Not peer reviewed
+**[Preprint PDF, 15 pages](preprint.pdf)** · [Version 2.0.0](https://github.com/mbmarsirius/gbt-field-audit/releases/tag/v2.0.0) · Not peer reviewed
 
-[Abstract and citation files](https://mbmarsirius.github.io/mustafa-bulutoglulari/green-bank/) · [DOI 10.5281/zenodo.25502130](https://doi.org/10.5281/zenodo.25502130) · [Mustafa Bulutoglulari — publications](https://mbmarsirius.github.io/mustafa-bulutoglulari/)
+[Version 1 DOI](https://doi.org/10.5281/zenodo.25502130) · [Original analysis](https://github.com/mbmarsirius/gbt-field-audit/releases/tag/v1.0.0) · [Author and publications](https://mbmarsirius.github.io/mustafa-bulutoglulari/)
 
-Companion analysis for *Which Field Did Green Bank Observe? Testing Discrepant Breakthrough Listen Coordinates with Galactic H I and Scan Timing*.
+## What changed in version 2
 
-The practical question is which sky region a scan sampled when its recorded coordinates disagree with the named star. The code compares two positions using the shape of the Galactic 21 cm line. It also checks coordinate transfer between products and fits a separate timing model.
+The 21 cm test can distinguish both directions. Of 31 previously unexamined southern line intervals, 29 pass quality checks. All 29 favor the southern field and 26 meet the full rule. In a separate check, nine new comparison scans favor south. Seven pass the stricter rule. Across six sequences, the comparison groups have opposite median preferences even when the observing role and even scan parity agree.
 
-## Run offline
+The release also covers a short scan of HIP 11446, a comparison near HIP 116936 and a timing test of 102 transitions. Four catalog pairs exceed the available time under the stated assumptions. The strongest conflict fails the spectral checks at the endpoints. No antenna trajectory or source of a narrowband signal is inferred.
+
+## Reproduce the additional results
+
+See the [measurements and code](analysis-v2/) for the input definitions, units and limitations. Use a Python environment with the packages in [requirements.txt](analysis-v2/requirements.txt). Run in a writable copy with assertions enabled.
+
+```sh
+cd analysis-v2
+python3 -B check.py
+python3 -B figures.py
+```
+
+## Reproduce the original tests from the repository root
 
 Use Python 3.9 or later from this directory. The scripts use only the standard library. The first command prints a JSON report. The second runs six tests, including threshold and sensitivity checks.
 
@@ -19,9 +31,9 @@ python3 -B analyze.py
 python3 -B -m unittest -v
 ```
 
-This release starts from derived measurements. It recomputes classifications, contrasts, packing residuals, counts, timing predictions and errors. The inputs already incorporate archive matching, stellar propagation, sky interpolation, spectrum processing, velocity corrections, Fourier bounds and horizontal coordinate transforms. Repeating those upstream operations requires the original sources and additional processing. No observation arrays, survey pixels, catalog extracts, hit files or third-party correction tables are distributed here.
+This release starts from derived measurements. It recomputes classifications, contrasts, packing residuals, counts, timing predictions and errors. The inputs already incorporate archive matching, stellar propagation, sky interpolation, spectrum processing, velocity corrections, Fourier bounds and horizontal coordinate transforms. Repeating those upstream operations requires the original sources and additional processing. The upstream observation arrays, survey pixels and hit files are available from the source archives.
 
-## Key comparison
+## Original comparison in version 1
 
 **H** denotes the numeric header field and **S** the propagated stellar position. A higher correlation indicates preference. A decisive outcome also requires separation between models, sufficient fit and stability. Excluded scans have blank scores and never enter the preference counts.
 
@@ -64,6 +76,6 @@ The archived [Cold Case analysis](https://doi.org/10.5281/zenodo.25244080) and [
 
 ## Provenance and review
 
-This preprint reports an archival analysis of public observations. OpenAI Codex and multiple AI agents were used for study design, literature review, code, data analysis, verification, plotting and manuscript drafting. The author reviewed the methods, results and figures and takes scientific responsibility. The linked software reproduces the reported core comparisons from derived tables. No journal peer review is claimed.
+This preprint reports an archival analysis of public observations. OpenAI Codex and multiple AI agents were used for study design, literature review, code, data analysis, verification, plotting and manuscript drafting. The author reviewed the methods, analyses, code outputs and figures and takes scientific responsibility for this work. The linked software reproduces the reported core comparisons from derived tables. No journal peer review is claimed.
 
 Please cite the named author, paper title, version, date and repository URL. Original observations and third-party products remain subject to their respective terms.

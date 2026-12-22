@@ -1,0 +1,22 @@
+{
+  "conditions": {
+    "decisive": true,
+    "opposite": true,
+    "records": true,
+    "session": true,
+    "stars": true
+  },
+  "counter_labels": 0,
+  "days": 9,
+  "decisive_labels": 11,
+  "median_delta": 0.1672696056152095,
+  "n": 29,
+  "nominal_better_header": 11,
+  "passed": true,
+  "positive_labels": 12,
+  "positive_rows": 29,
+  "positive_sessions": 10,
+  "sessions": 10,
+  "stars": 12,
+  "strict_rows": 26
+}

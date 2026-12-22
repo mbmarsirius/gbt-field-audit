@@ -1,0 +1,8 @@
+id,hip,session,date,sample,predicted,failure
+70397,98570,AGBT16A_999_177,2016-05-06,historic,N,too_many_narrow_spikes
+70544,43805,AGBT16A_999_180,2016-05-07,historic,N,too_many_narrow_spikes
+70992,105668,AGBT16A_999_187,2016-05-13,new,S,too_many_narrow_spikes
+71004,105668,AGBT16A_999_187,2016-05-13,new,S,too_many_narrow_spikes
+71566,99034,AGBT16A_999_197,2016-05-21,historic,N,too_many_narrow_spikes
+71570,99221,AGBT16A_999_197,2016-05-21,historic,N,too_many_narrow_spikes
+71646,112504,AGBT16A_999_199,2016-05-22,historic,N,too_many_narrow_spikes
